@@ -1,0 +1,28 @@
+body {
+    background-image: linear-gradient(0deg, #0e4c80, #ffffff);
+}
+
+h1 {
+    font-size: 60px;
+}
+
+button {
+    width: 320px;
+    height: 53px;
+    border-radius: 15px;
+    cursor: pointer;
+    align-items: center;
+    margin-top: 20px;
+    font-size: 30px;
+    padding: 10px;
+    display: flex;
+}
+
+button:hover {
+    transform: translateX(20px);
+}
+
+footer {
+    font-size: 40px;
+    position: absolute;
+}
