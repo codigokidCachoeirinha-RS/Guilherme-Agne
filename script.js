@@ -15,10 +15,14 @@ function Add_Items() {
                 
                 const img_bruh = document.createElement("img");
                 img_bruh.src = `Items_Image/${ dados[item_info].Image_ID }.png`;
-                img_bruh.alt = "imagem item";
+                img_bruh.alt = item_info + "_imagem";
                 img_bruh.width = 170;
+                img_bruh.height = 170;
                 img_bruh.style.marginLeft = "auto";
+                img_bruh.style.marginRight = "20px";
+                img_bruh.style.marginTop = "auto";
                 img_bruh.style.borderRadius = "10px";
+                img_bruh.style.border = "5px solid black"
                 item.appendChild(img_bruh);
                 
                 const buttons_part = document.createElement("div");
@@ -53,10 +57,12 @@ function Add_Items() {
                 const quantidade_estoque = document.createElement("h3");
                 quantidade_estoque.style.width = "400px"
                 quantidade_estoque.textContent = `Estoque: ${dados[item_info].Estoque}x`;
-                quantidade_estoque.style.marginTop = "10px";
-                quantidade_estoque.style.marginRight = "130px";
-                quantidade_estoque.style.fontSize = "40px";
+                quantidade_estoque.style.margin = "150px";
+                quantidade_estoque.style.marginLeft = "auto";
+                quantidade_estoque.style.marginRight = "220px";
                 quantidade_estoque.style.textAlign = "right";
+                quantidade_estoque.style.fontSize = "30px";
+                quantidade_estoque.style.flexWrap = "wrap";
                 item.appendChild(quantidade_estoque);
             };
     });

@@ -16,5 +16,11 @@
         "Estoque" : 7,
         "Id_Item" : 3,
         "Image_ID" : "cat-cats"
+    },
+    "Estojo Maneirão" : {
+        "Preço" : 70,
+        "Estoque" : 30,
+        "Id_Item" : 4,
+        "Image_ID" : "beleza-divina"
     }
 }
